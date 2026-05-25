@@ -1,0 +1,1 @@
+# brandsearch-claude-mcp
